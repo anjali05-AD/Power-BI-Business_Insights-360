@@ -47,7 +47,7 @@ A thorough understanding of the available data is the first step toward effectiv
 * **Dimension Tables:** Contain static, descriptive data about business entities like customers and products.
 * **Fact Tables:** Contain quantitative, transactional data, such as sales figures and forecast quantities.
 
-### **Database: `gdb041` (Sales Data)**
+### **Database:**
 
 This database contains the core operational data related to customers, markets, products, and sales.
 
@@ -105,12 +105,34 @@ In Home view, all the views button will be available. User will land on specific
 * Finance View
 * Sales View
 * Marketing View
-* Supply chain View
+* Supply chain View  
 * Executive View
 * Top Products
 
 ## **Overall Report**
+[https://github.com/user-attachments/assets/34e63183-b360-4aab-ae53-1a232abdbc5e](https://github.com/user-attachments/assets/34e63183-b360-4aab-ae53-1a232abdbc5e)
+
+## **Info**
+<img width="1203" height="660" alt="Screenshot 2025-10-10 183742" src="https://github.com/user-attachments/assets/98a337f2-aaea-4283-8e48-57f7e3e17cb2" />
+
+## **Finance View**
+[https://github.com/user-attachments/assets/0104c9e2-21bd-4aa0-b1c4-23ab41aa6269](https://github.com/user-attachments/assets/0104c9e2-21bd-4aa0-b1c4-23ab41aa6269)
+
+## **Sales View**
+[https://github.com/user-attachments/assets/2bc4903d-789e-4517-9606-39812260daf8](https://github.com/user-attachments/assets/2bc4903d-789e-4517-9606-39812260daf8)
+
+## **Marketing View**
+[https://github.com/user-attachments/assets/af7ba5bc-e773-4a5d-b37e-030e5aa37b1e](https://github.com/user-attachments/assets/af7ba5bc-e773-4a5d-b37e-030e5aa37b1e)
 
 
+## **Supply Chain View**
+[https://github.com/user-attachments/assets/95627ebc-6ddf-42f4-9c94-70a1ba467f1e](https://github.com/user-attachments/assets/95627ebc-6ddf-42f4-9c94-70a1ba467f1e)
 
+
+## **Executive View**
+[https://github.com/user-attachments/assets/8d3b4d1c-8b81-4a4d-9204-cf7208414803](https://github.com/user-attachments/assets/8d3b4d1c-8b81-4a4d-9204-cf7208414803)
+
+
+## **Top Products**
+[https://github.com/user-attachments/assets/aff5371c-34ee-44f4-8410-6d26eea17f4b](https://github.com/user-attachments/assets/aff5371c-34ee-44f4-8410-6d26eea17f4b)
 
