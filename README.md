@@ -40,14 +40,14 @@ Before development, a thorough kick-off session was held with stakeholders to en
 * **Dashboarding Tool:** Power BI Desktop
 
 
-### **Dataset & Data Source Details**
+## **Dataset & Data Source Details**
 
 A thorough understanding of the available data is the first step toward effective analysis. The project utilizes a data warehouse structure with two primary types of tables:
 
 * **Dimension Tables:** Contain static, descriptive data about business entities like customers and products.
 * **Fact Tables:** Contain quantitative, transactional data, such as sales figures and forecast quantities.
 
-### **Database:**
+## **Database:**
 
 This database contains the core operational data related to customers, markets, products, and sales.
 
@@ -83,11 +83,11 @@ This database contains the core operational data related to customers, markets, 
     * **Key Column:** Contains the actual `sold_quantity` instead of a forecast value.
 
 
-### **Importing data into PowerBi**
+## **Importing data into PowerBi**
 
 * The datasets were imported from the MySQL databases into Power BI using the standard database connector by providing the necessary server and access credentials.
 
-### **Data Model**
+## **Data Model**
 * Data modeling plays a vital role and is considered as the basement of report. All the visuals will be build upon the data model.
 * Poor data modeling affects the over all performance of the report.
 * Following Good practices of data modeling is must. Refer this page to get to know the good practices Blog
