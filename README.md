@@ -3,34 +3,92 @@
 
 This project is a comprehensive Power BI dashboard designed to provide a 360-degree view of a business's performance across various dimensions. It empowers stakeholders from Finance, Sales, Marketing, and Supply Chain with actionable insights to make data-driven decisions.
 
-**[Live Dashboard Link]** (https://www.novypro.com/profile_about/anjali-?Popup=memberProject&Data=1760100385302x567503976900181300)`<- Add the public link to your Power BI report here!`
+[Live Dashboard Link](https://www.novypro.com/profile_about/anjali-?Popup=memberProject&Data=1760100385302x567503976900181300)
 
-## 🎯 Project Overview
+##  Problem Statement
+AtliQ Hardware is a fast-growing company that sells computers and accessories globally through three primary channels: Retailers, Direct, and Distributors.
+Despite its rapid growth, the company recently faced an unforeseen loss after expanding into the American market. This decision was based on traditional methods like surveys, intuition, and basic Excel analysis. In a competitive landscape where rivals leverage dedicated analytics teams, AtliQ Hardware recognized the urgent need to adopt a data-driven culture to ensure future success and industry survival.
 
-The "Business Insights 360" dashboard is an all-in-one solution for analyzing complex business data. It transforms raw data into an intuitive and interactive experience, allowing users to explore everything from high-level executive summaries to granular details in the profit and loss statement. The goal is to identify sales trends, pinpoint top-performing products and customers, evaluate market performance, and track forecast accuracy—all from a single, unified interface.
+##  Project Objective
+The primary objective is to build a robust and interactive Power BI dashboard that provides deep insights into the company's Business Insights performance. This will empower management to move from intuitive decision-making to a strategy backed by solid data.
 
-## ✨ Key Features & Functionality
+## Company’s back ground
+AltiQ hardware is a company which has grown vastly in the recent years, and opened business all over the globe. It is a company which sells, computer and computer accessories through three mediums/channel
+* Retailers
+* Direct
+* Distributors
 
-* **Dynamic P&L Analysis:** The Finance view features a fully interactive Profit & Loss statement. Clicking on any line item (e.g., *Net Sales*, *Post Invoice Deductions*) dynamically updates the main performance chart, providing a clear visual correlation between P&L components and performance over time.
-* **Rich, Interactive Tooltips:** In the Sales view, hovering over a customer or product reveals a detailed tooltip chart, showcasing their specific Net Sales and Gross Margin trends. This allows for quick, on-the-fly analysis without leaving the main page.
-* **Comprehensive Filtering:** The dashboard is equipped with powerful slicers for **date (Year, Quarter, YTD)**, **region**, **market**, **customer**, and **product**, enabling deep-dive analysis and customized views.
+Recently the company has faced a unforeseen loss by opening store in America based on the surveys, intuition and some excel analysis and also the company’s competitors has handful of analytics team to perform analysis and make data driven decision. So, the AltiQ hardware has no other option other than building their analytics team for data driven insights and decisions in the future to survive better in the industry.
 
-* **Multi-Perspective Views:** Includes five distinct, purpose-built pages tailored for different business functions:
-    * 💰 **Finance View:** In-depth P&L analysis.
-    * 📈 **Sales View:** Customer and product performance breakdown.
-    * 📢 **Marketing View:** Region and market performance analysis.
-    * 🚚 **Supply Chain View:** Forecast accuracy and error trend analysis.
-    * 🤵 **Executive View:** A consolidated, high-level dashboard for leadership.
-* **Performance vs. Target Tracking:** Key metrics are compared against benchmarks and last year's performance to provide immediate context on business health and growth.
+## Project Kick-off & Requirements Gathering
+Project kick off session, where you should get clear of for what and why this project 
 
-## 🛠️ Technical Skills & Tools
+Before development, a thorough kick-off session was held with stakeholders to ensure alignment and clarity. The discovery process was guided by key questions, including:
+* **Objective:** What is the core purpose of building this Power BI dashboard?
+* **Success Metrics:** How will the success of this project be measured?
+* **Timeline:** What is the delivery deadline for the project?
+* **Stakeholders & Audience:** Who will be the primary users of this dashboard and for what purpose?
+* **Expectations & Fears:** What are the key hopes and concerns stakeholders have regarding this project?
+* **Data & Resources:** What data sources and resources are required to build the dashboard?
+* **Design Input:** Are there any specific design or visualization preferences from the stakeholders?
 
-* **Business Intelligence:** Microsoft Power BI
-* **Data Analysis:** DAX (Data Analysis Expressions) for creating complex measures and KPIs.
-* **Data Transformation:** Power Query for data cleaning, shaping, and modeling.
-* **Data Visualization:** Designing intuitive and user-friendly dashboards and reports.
-* **UI/UX:** Creating a seamless user experience with clear navigation and interactive elements.
+## Technical Stack & Tools 🛠️
+* **Data Source:** MySQL Database
+* **ETL Tool:** Power Query (within Power BI)
+* **Data Modeling:** Power BI Data Model
+* **DAX:** For creating calculated measures and columns
+* **Dashboarding Tool:** Power BI Desktop
 
----
+
+### **Dataset & Data Source Details**
+
+A thorough understanding of the available data is the first step toward effective analysis. The project utilizes a data warehouse structure with two primary types of tables:
+
+* **Dimension Tables:** Contain static, descriptive data about business entities like customers and products.
+* **Fact Tables:** Contain quantitative, transactional data, such as sales figures and forecast quantities.
+
+### **Database: `gdb041` (Sales Data)**
+
+This database contains the core operational data related to customers, markets, products, and sales.
+
+* **`dim_customer`**
+    * Contains details for 75 distinct customers across 27 markets (e.g., India, USA, Spain).
+    * Features two platform types:
+        * **Brick & Mortar:** Physical/offline stores.
+        * **E-commerce:** Online stores (e.g., Amazon, Flipkart).
+    * Includes three distinct sales channels:
+        * Retailer
+        * Direct
+        * Distributors
+
+* **`dim_market`**
+    * Contains geographical data for 27 distinct markets.
+    * Organized into 7 sub-zones and 4 primary regions (APAC, EU, LATAM, and `nan`).
+
+* **`dim_product`**
+    * Contains details for all product variants across 14 different categories (e.g., Internal HDD, Keyboard).
+    * Products are grouped into three main divisions:
+        * **P & A (Peripherals & Accessories):** Includes items like keyboards.
+        * **PC (Personal Computer):** Includes Notebooks and Desktops.
+        * **N & S (Networking & Storage):** Includes items like Internal HDDs.
+
+* **`fact_forecast_monthly`**
+    * This denormalized table provides future customer demand forecasts on a monthly basis.
+    * **Purpose:** Helps improve customer satisfaction and reduce warehouse storage costs.
+    * **Key Column:** Contains a `forecast_quantity` value for each customer-product combination.
+    * **Note:** All dates are standardized to the first day of the month.
+
+* **`fact_sales_monthly`**
+    * Structurally similar to the forecast table but contains historical sales data.
+    * **Key Column:** Contains the actual `sold_quantity` instead of a forecast value.
 
 
+### **Importing data into PowerBi**
+
+* The datasets were imported from the MySQL databases into Power BI using the standard database connector by providing the necessary server and access credentials.
+
+### **Data Model**
+* Data modeling plays a vital role and is considered as the basement of report. All the visuals will be build upon the data model.
+* Poor data modeling affects the over all performance of the report.
+* Following Good practices of data modeling is must. Refer this page to get to know the good practices Blog
+* In this project, we have followed Snowfall data modeling method
