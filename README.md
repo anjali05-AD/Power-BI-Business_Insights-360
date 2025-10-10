@@ -5,6 +5,8 @@ This project is a comprehensive Power BI dashboard designed to provide a 360-deg
 
 [Live Dashboard Link](https://www.novypro.com/profile_about/anjali-?Popup=memberProject&Data=1760100385302x567503976900181300)
 
+[LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7375945569875357696/)
+
 ##  Problem Statement
 AtliQ Hardware is a fast-growing company that sells computers and accessories globally through three primary channels: Retailers, Direct, and Distributors.
 Despite its rapid growth, the company recently faced an unforeseen loss after expanding into the American market. This decision was based on traditional methods like surveys, intuition, and basic Excel analysis. In a competitive landscape where rivals leverage dedicated analytics teams, AtliQ Hardware recognized the urgent need to adopt a data-driven culture to ensure future success and industry survival.
