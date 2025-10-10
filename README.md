@@ -34,7 +34,7 @@ Before development, a thorough kick-off session was held with stakeholders to en
 * **Data & Resources:** What data sources and resources are required to build the dashboard?
 * **Design Input:** Are there any specific design or visualization preferences from the stakeholders?
 
-## Technical Stack & Tools 🛠️
+## Technical Stack & Tools 
 * **Data Source:** MySQL Database
 * **ETL Tool:** Power Query (within Power BI)
 * **Data Modeling:** Power BI Data Model
@@ -125,7 +125,6 @@ In Home view, all the views button will be available. User will land on specific
 
 ## **Marketing View**
 [https://github.com/user-attachments/assets/af7ba5bc-e773-4a5d-b37e-030e5aa37b1e](https://github.com/user-attachments/assets/af7ba5bc-e773-4a5d-b37e-030e5aa37b1e)
-
 
 ## **Supply Chain View**
 [https://github.com/user-attachments/assets/95627ebc-6ddf-42f4-9c94-70a1ba467f1e](https://github.com/user-attachments/assets/95627ebc-6ddf-42f4-9c94-70a1ba467f1e)
