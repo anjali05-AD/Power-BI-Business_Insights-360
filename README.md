@@ -87,7 +87,7 @@ This database contains the core operational data related to customers, markets, 
 
 ## **Importing data into PowerBi**
 
-* The datasets were imported from the MySQL databases into Power BI using the standard database connector by providing the necessary server and access credentials.
+ The datasets were imported from the MySQL databases into Power BI using the standard database connector by providing the necessary server and access credentials.
 
 ## **Data Model**
 * Data modeling plays a vital role and is considered as the basement of report. All the visuals will be build upon the data model.
