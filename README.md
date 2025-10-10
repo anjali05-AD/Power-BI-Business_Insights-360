@@ -92,3 +92,21 @@ This database contains the core operational data related to customers, markets, 
 * Poor data modeling affects the over all performance of the report.
 * Following Good practices of data modeling is must. Refer this page to get to know the good practices Blog
 * In this project, we have followed Snowfall data modeling method
+
+<img width="720" height="450" alt="Image" src="https://github.com/user-attachments/assets/230e602d-3158-4d99-bd21-ccc7cd34d668" />
+
+## **Dashboard designing**
+* Based on the mock ups received as requirement, the team will start designing the visuals and create measure as and when required
+
+## **Home view**
+In Home view, all the views button will be available. User will land on specific view page by clicking the button
+
+* Info
+* Finance View
+* Sales View
+* Marketing View
+* Supply chain View
+* Executive View
+* Top Products
+
+## **Overall Report**
