@@ -96,7 +96,7 @@ This database contains the core operational data related to customers, markets, 
 <img width="720" height="450" alt="Image" src="https://github.com/user-attachments/assets/230e602d-3158-4d99-bd21-ccc7cd34d668" />
 
 ## **Dashboard designing**
-* Based on the mock ups received as requirement, the team will start designing the visuals and create measure as and when required
+ Based on the mock ups received as requirement, the team will start designing the visuals and create measure as and when required
 
 ## **Home view**
 In Home view, all the views button will be available. User will land on specific view page by clicking the button
